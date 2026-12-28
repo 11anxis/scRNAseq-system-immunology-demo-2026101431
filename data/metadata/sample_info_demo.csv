@@ -1,0 +1,5 @@
+sample_id,group,n_cells,batch,description
+S01,control,4821,batch1,peripheral blood mononuclear cells
+S02,control,5106,batch1,peripheral blood mononuclear cells
+S03,disease,4633,batch2,peripheral blood mononuclear cells
+S04,disease,4970,batch2,peripheral blood mononuclear cells
